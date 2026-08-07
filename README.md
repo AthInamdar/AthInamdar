@@ -7,7 +7,7 @@
 
 ## 🎓 **Education**
 **Vivekanand Education Society’s Institute of Technology (VESIT)** — *B.E. Computer Engineering*  
-📍 University of Mumbai | **GPA: 8.79/10**  
+📍 University of Mumbai | **GPA: 8.91/10**  
 🗓️ *Nov 2022 – Jun 2026*
 
 **12th (HSC) — Chaitanya’s International School, Baramati** — **77%**  
