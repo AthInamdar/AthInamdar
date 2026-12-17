@@ -50,7 +50,7 @@ Developing my software engineering practice, with a focus on Java, Spring Boot, 
 **AI Transformation Consultant — Tata iQ (Job Simulation)** · July 2025  
 Completed simulated consulting work involving financial data analysis, credit risk prediction, and AI strategy.
 
-**Placement Coordinator — Training & Placement Cell, VESIT** · 2024–2026  
+**Placement Coordinator — Training & Placement Cell, VESIT** · 2024–Present  
 Supported campus recruitment drives and coordination between recruiters and students.
 
 ---
